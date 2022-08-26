@@ -19,7 +19,7 @@ h1{
     border: none;
 }
 body{
-    background-image: url( https://cdn.glitch.global/561c9a6a-1c3c-4297-86aa-cb594a33a1f7/cofee.avif?v=1661489837289 );
+    background-image: url( https://images.unsplash.com/photo-1506619216599-9d16d0903dfd?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=869&q=80 );
     background-repeat: no-repeat;
     background-size: cover;
     min-height: 100vh;
@@ -30,7 +30,7 @@ body{
     background: #EC9B3B;
     list-style-type: none;
     height: 60px;
-    width: 50%;
+    width: 40%;
     text-align: center;
     color:bisque;
     font-size: 20px;
